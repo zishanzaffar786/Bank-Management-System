@@ -1,0 +1,8 @@
+BANK MANAGEMENT SYSTEM - SAMPLE ANALYSIS
+
+Total Records: 100
+Total Deposits: 180482
+Total Withdrawals: 347646
+Average Transaction: 5281.28
+Maximum Transaction: 9969
+Minimum Transaction: 528
